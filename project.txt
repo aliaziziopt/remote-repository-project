@@ -2,3 +2,5 @@ Remote repository demo project
 Initial version
 
 Local repository is ready for synchronization.
+
+This line is added remotely.
